@@ -1,0 +1,48 @@
+header {
+    background: linear-gradient(
+        135deg,
+        #1D428A,
+        #0B1F41
+    );
+    color: white;
+    text-align: center;
+    padding: 5rem 1.5rem;
+    border-bottom: 5px solid #FFC72C;
+}
+
+header h1 {
+    color: #FFC72C;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: white;
+}
+main {
+    max-width: 1100px;
+    width: 90%;
+    margin: 3rem auto;
+}
+
+main section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid #FFC72C;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+    color: #1D428A;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+main p {
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
