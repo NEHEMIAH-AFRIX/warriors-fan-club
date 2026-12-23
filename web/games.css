@@ -14,3 +14,29 @@ header h1 {
 header p {
     font-size: 1.2rem;
 }
+main {
+    max-width: 1100px;
+    width: 90%;
+    margin: 3rem auto;
+}
+
+main section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-top: 4px solid #1D428A;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+    color: #1D428A;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+main p {
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
