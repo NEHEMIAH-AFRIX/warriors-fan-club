@@ -1,3 +1,39 @@
+/* Basketball values grid */
+main ol {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+}
+main ol li {
+    background-color: #1D428A;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-bottom: 4px solid #FFC72C;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+main ol li:hover {
+    transform: translateY(-5px);
+}
+/* Tablet */
+@media (min-width: 600px) {
+    main ol {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+    main ol {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
 header {
     background-color: #FFC72C;
     color: #0B1F41;
@@ -39,4 +75,47 @@ main p {
     color: #333;
     font-size: 1.1rem;
     line-height: 1.8;
+}
+/* Matchup table */
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    text-align: left;
+}
+
+main table caption {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #1D428A;
+    margin-bottom: 1rem;
+}
+
+main th {
+    background-color: #1D428A;
+    color: white;
+    padding: 1rem;
+    border: 1px solid #1D428A;
+}
+
+main td {
+    padding: 1rem;
+    border: 1px solid #dddddd;
+    color: #0B1F41;
+}
+
+main tbody tr:nth-child(even) {
+    background-color: #f0f4fa;
+}
+
+main tbody tr:hover {
+    background-color: #fff3cc;
+    transition: background-color 0.3s ease;
+}
+@media (max-width: 600px) {
+    main th,
+    main td {
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
 }
