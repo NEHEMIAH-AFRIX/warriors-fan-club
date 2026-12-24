@@ -1,0 +1,138 @@
+/* Join page header */
+header {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 3rem 1rem;
+    border-bottom: 5px solid var(--warriors-gold);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--warriors-gold);
+    margin-bottom: 1rem;
+}
+
+header p {
+    font-size: 1.1rem;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 2rem auto;
+    flex: 1;
+}
+
+main section:first-child {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+main h2 {
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: var(--warriors-gold);
+    margin: 2rem 0;
+}
+/* Registration form */
+main section:last-child {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+main section:last-child h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    color: var(--dark-navy);
+    margin-bottom: 0.5rem;
+}
+
+form input:not([type="submit"]):not([type="reset"]),
+form select,
+form textarea {
+    width: 100%;
+    padding: 0.9rem;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: #f8f9fa;
+    box-sizing: border-box;
+}
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 2px solid var(--primary-blue);
+    border-color: var(--primary-blue);
+    background-color: var(--white);
+}
+
+form textarea {
+    resize: vertical;
+}
+form input[type="submit"],
+form input[type="reset"] {
+    padding: 0.9rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form input[type="submit"] {
+    background-color: var(--primary-blue);
+    color: var(--white);
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--dark-navy);
+}
+
+form input[type="reset"] {
+    background-color: var(--warriors-gold);
+    color: var(--dark-navy);
+    margin-left: 0.5rem;
+}
+
+form input[type="reset"]:hover {
+    background-color: #e5af00;
+}
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    main section:last-child {
+        padding: 1.2rem;
+    }
+
+    form input[type="submit"],
+    form input[type="reset"] {
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+}
