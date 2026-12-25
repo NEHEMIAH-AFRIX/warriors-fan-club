@@ -1,88 +1,44 @@
 /* Team Page Header */
-/* Geometric Team Header */
 header {
-    position: relative;
-    overflow: hidden;
-    background: linear-gradient(
-        120deg,
-        #0B1F41 0%,
-        #1D428A 65%,
-        #006BB6 100%
-    );
+    background-color: #1D428A;
     color: white;
     text-align: left;
-    padding: 5rem 8% 6rem;
+    padding: 4rem 2rem;
     border-bottom: 8px solid #FFC72C;
-    clip-path: polygon(
-        0 0,
-        100% 0,
-        100% 88%,
-        0 100%
-    );
-}
-
-/* Decorative diagonal stripes */
-header::before {
-    content: "";
-    position: absolute;
-    top: -50%;
-    right: 8%;
-    width: 35px;
-    height: 200%;
-    background: rgba(255, 199, 44, 0.3);
-    transform: rotate(25deg);
-    pointer-events: none;
-}
-
-header::after {
-    content: "";
-    position: absolute;
-    top: -50%;
-    right: 14%;
-    width: 12px;
-    height: 200%;
-    background: rgba(255, 255, 255, 0.15);
-    transform: rotate(25deg);
-    pointer-events: none;
 }
 
 header h1 {
-    position: relative;
-    z-index: 1;
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    font-weight: 800;
+    font-size: 2.5rem;
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 1rem;
 }
 
 header p {
-    position: relative;
-    z-index: 1;
     color: #FFC72C;
     font-size: 1.1rem;
-    letter-spacing: 1px;
 }
 
 /* Team Page Main Layout */
 main {
     max-width: 1100px;
     margin: 2rem auto;
-    padding: 1.5rem;
+    padding: 1rem;
 }
 
+/* General Sections */
 main section {
-    background: #0B1F41;
+    background-color: #0B1F41;
     color: white;
     padding: 2rem;
     margin-bottom: 2rem;
     border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
 main section h2 {
     color: #FFC72C;
     text-transform: uppercase;
-    letter-spacing: 2px;
     border-bottom: 2px solid #FFC72C;
     padding-bottom: 0.75rem;
     margin-bottom: 1rem;
@@ -91,6 +47,7 @@ main section h2 {
 main section p {
     line-height: 1.8;
 }
+
 /* Team Information Grid */
 main section ul {
     display: grid;
@@ -103,29 +60,43 @@ main section ul {
 
 /* Information Cards */
 main section ul li {
-    position: relative;
-    background: #1D428A;
+    background-color: #1D428A;
     color: white;
     padding: 1.5rem;
     border-left: 5px solid #FFC72C;
     border-radius: 8px;
-    font-weight: 600;
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
 }
 
 /* Highlight the Team Name */
 main section ul li:first-child {
-    background: #FFC72C;
+    background-color: #FFC72C;
     color: #0B1F41;
     border-left: 5px solid #1D428A;
-    font-size: 1.3rem;
 }
 
-/* Card Hover Effect */
+/* Hover Effect */
 main section ul li:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    background-color: #006BB6;
+    color: white;
+}
+
+/* Team Spirit */
+main section:last-child {
+    background-color: #1D428A;
+    border: 3px solid #FFC72C;
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+main section:last-child h2 {
+    border-bottom: none;
+}
+
+main section:last-child p {
+    max-width: 700px;
+    margin: 0 auto;
 }
 
 /* Tablet and Desktop */
@@ -136,142 +107,5 @@ main section ul li:hover {
 
     main section ul li:first-child {
         grid-column: span 2;
-    }
-}
-main section ul {
-    counter-reset: team-info;
-}
-
-main section ul li {
-    counter-increment: team-info;
-}
-
-main section ul li::before {
-    content: "0" counter(team-info);
-    display: block;
-    font-size: 0.85rem;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 0.5rem;
-    color: #FFC72C;
-}
-
-main section ul li:first-child::before {
-    color: #1D428A;
-}
-/* Team Spirit Court */
-main section:last-child {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-    background: repeating-linear-gradient(
-        90deg,
-        #0B1F41 0px,
-        #0B1F41 45px,
-        #10294F 45px,
-        #10294F 90px
-    );
-    color: white;
-    border: 3px solid #FFC72C;
-    border-radius: 12px;
-    padding: 3rem 2rem;
-    text-align: center;
-}
-/* Team Spirit Basketball Court */
-main section:last-child {
-    position: relative;
-    overflow: hidden;
-    text-align: center;
-
-    background:
-        radial-gradient(
-            circle at center,
-            transparent 55px,
-            rgba(255, 199, 44, 0.35) 56px,
-            rgba(255, 199, 44, 0.35) 59px,
-            transparent 60px
-        ),
-        linear-gradient(
-            90deg,
-            transparent 49.8%,
-            rgba(255, 199, 44, 0.3) 50%,
-            transparent 50.2%
-        ),
-        repeating-linear-gradient(
-            90deg,
-            #0B1F41 0px,
-            #0B1F41 45px,
-            #10294F 45px,
-            #10294F 90px
-        );
-
-    border: 3px solid #FFC72C;
-    border-radius: 12px;
-    padding: 4rem 2rem;
-    color: white;
-}
-
-/* Team Spirit Heading */
-main section:last-child h2 {
-    color: #FFC72C;
-    font-size: clamp(1.5rem, 4vw, 2.2rem);
-    letter-spacing: 3px;
-    border: none;
-    padding-bottom: 0;
-    margin-bottom: 1rem;
-}
-
-/* Team Spirit Paragraph */
-main section:last-child p {
-    max-width: 700px;
-    margin: 0 auto;
-    line-height: 1.8;
-    font-size: 1.1rem;
-}
-/* Mobile Team Page */
-@media (max-width: 600px) {
-    header {
-        padding: 3rem 1.5rem 4rem;
-    }
-
-    header h1 {
-        font-size: 2rem;
-        letter-spacing: 1px;
-    }
-
-    header::before,
-    header::after {
-        opacity: 0.4;
-    }
-
-    main {
-        padding: 1rem;
-    }
-
-    main section {
-        padding: 1.25rem;
-    }
-
-    main section ul {
-        grid-template-columns: 1fr;
-    }
-
-    main section ul li:first-child {
-        grid-column: auto;
-    }
-
-    main section:last-child {
-        padding: 3rem 1.25rem;
-    }
-}
-
-/* Respect Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-    main section ul li {
-        transition: none;
-    }
-
-    main section ul li:hover {
-        transform: none;
     }
 }
